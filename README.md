@@ -19,11 +19,11 @@ The Splide slider does not degrade Accessibility, Best Practices and SEO 🎉
 </p>
 
 -----
+- [📖 &nbsp;Documentation](https://modbender.in/nuxt-splide/)
 - [🧪 &nbsp;Examples](https://splidejs.github.io/vue-splide/)
 - [📖 &nbsp;Splide Documentation](https://splidejs.com/integration/vue-splide/)
 - [🏀 Online playground](https://stackblitz.com/github/modbender/nuxt-splide?file=playground%2Fapp.vue)
 - [✨ &nbsp;Release Notes](/CHANGELOG.md)
-<!-- - [📖 &nbsp;Documentation](https://example.com) -->
 
 ## Features
 
@@ -55,7 +55,7 @@ The Splide slider does not degrade Accessibility, Best Practices and SEO 🎉
     export default defineNuxtConfig({
       modules: [
         'nuxt-splide'
-      ]
+      ],
       splide: {
         theme: 'default'
       }

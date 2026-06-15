@@ -2,7 +2,7 @@ export type SplideThemes = 'default' | 'skyblue' | 'sea-green' | 'core'
 
 export interface ModuleOptions {
   /**
-   * Language highlighting theme
+   * Splide slider theme stylesheet to load.
    *
    * @default 'default'
    */

@@ -1,6 +1,26 @@
 # Changelog
 
 
+## v1.2.0
+
+[compare changes](https://github.com/modbender/nuxt-splide/compare/v1.1.2...v1.2.0)
+
+### 🚀 Enhancements
+
+- Upgrade dependencies to the latest Nuxt 4, ESLint 10, Vitest 4 and `@nuxt/test-utils` 4
+- Widen Nuxt compatibility to support both Nuxt 3 and Nuxt 4
+- Switch the release workflow to npm OIDC Trusted Publishing (provenance, no token)
+- Publish user-facing documentation at [modbender.in/nuxt-splide](https://modbender.in/nuxt-splide/)
+
+### 🩹 Fixes
+
+- Correct the `theme` option JSDoc (was a stray "language highlighting" description)
+- Fix the missing comma in the README quick-setup `nuxt.config` snippet
+
+### ❤️ Contributors
+
+- Modbender
+
 ## v1.1.1
 
 [compare changes](https://github.com/modbender/nuxt-splide/compare/v1.1.0...v1.1.1)

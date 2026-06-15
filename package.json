@@ -1,6 +1,6 @@
 {
   "name": "nuxt-splide",
-  "version": "1.1.2",
+  "version": "1.2.0",
   "description": "Splide is lightweight slider/carousel, no dependencies, no lighthouse errors",
   "repository": "modbender/nuxt-splide",
   "keywords": [
@@ -22,7 +22,7 @@
     "typescript"
   ],
   "license": "MIT",
-  "packageManager": "pnpm@10.13.1",
+  "type": "module",
   "exports": {
     ".": {
       "types": "./dist/types.d.mts",
@@ -30,6 +30,7 @@
     }
   },
   "main": "./dist/module.mjs",
+  "types": "./dist/types.d.mts",
   "typesVersions": {
     "*": {
       ".": [
@@ -45,26 +46,29 @@
     "dev": "nuxi dev playground",
     "dev:build": "nuxi build playground",
     "dev:prepare": "nuxt-module-build build --stub && nuxt-module-build prepare && nuxi prepare playground",
-    "release": "npm run lint && npm run test && npm run prepack && changelogen --release && npm publish && git push --follow-tags",
+    "release": "pnpm run lint && pnpm run test && pnpm run prepack && changelogen --release && pnpm publish && git push --follow-tags",
     "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
     "test": "vitest run",
     "test:watch": "vitest watch"
   },
   "dependencies": {
-    "@nuxt/kit": "^4.0.1",
+    "@nuxt/kit": "^4.4.8",
     "@splidejs/vue-splide": "^0.6.12",
-    "defu": "^6.1.4"
+    "defu": "^6.1.7"
   },
   "devDependencies": {
     "@nuxt/devtools": "latest",
-    "@nuxt/eslint-config": "^1.7.1",
+    "@nuxt/eslint-config": "^1.16.0",
     "@nuxt/module-builder": "^1.0.2",
-    "@nuxt/schema": "^4.0.2",
-    "@nuxt/test-utils": "^3.19.2",
-    "@types/node": "^24.1.0",
+    "@nuxt/schema": "^4.4.8",
+    "@nuxt/test-utils": "^4.0.3",
+    "@types/node": "^24.9.3",
     "changelogen": "^0.6.2",
-    "eslint": "^9.32.0",
-    "nuxt": "^4.0.2",
-    "vitest": "^3.2.4"
-  }
+    "eslint": "^10.5.0",
+    "nuxt": "^4.4.8",
+    "typescript": "~5.8.3",
+    "vitest": "^4.1.9"
+  },
+  "packageManager": "pnpm@10.26.0"
 }
