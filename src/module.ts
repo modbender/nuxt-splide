@@ -54,7 +54,7 @@ export default defineNuxtModule<ModuleOptions>({
       })
     })
 
-    nuxt.options.css = [...(nuxt.options.css || []), themeCSS]
+    nuxt.options.css = [themeCSS, ...(nuxt.options.css || [])]
 
     nuxt.options.build.transpile = [
       ...(nuxt.options.build?.transpile || []),
